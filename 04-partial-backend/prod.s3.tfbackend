@@ -1,0 +1,5 @@
+# Other attributes (other than key) can be in backend block or here
+# bucket       = "terraform-aws-pt2-maddy-backend"
+key          = "04-backends/prod/state.tfstate"
+# region       = "ap-south-1"
+# use_lockfile = true
