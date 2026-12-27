@@ -25,10 +25,20 @@ git pull
 ```
 # Migrate State
 terraform init -migrate-state
+# Update versions
+terraform init -upgrade
 # For changing locks from DynamoDB to S3
 terraform init -reconfigure
 # Partial Backend
 terraform init -backend-config=dev.s3.tfbackend
 # Partial Backend + New Backend
 terraform init -backend-config=prod.s3.tfbackend -migrate-state
+```
+
+## 4. Tererafrom Commands
+```
+terraform apply -auto-approve
+terraform destroy -auto-approve
+# Effective version of terraform and providers
+terraform version
 ```
